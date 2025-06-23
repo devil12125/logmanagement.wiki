@@ -1,0 +1,1 @@
+![BusinesslogAI](https://www.businesslogmanagement.com/screenshot/en2025/ai.png)
